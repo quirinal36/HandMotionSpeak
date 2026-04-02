@@ -1,0 +1,6 @@
+scikit-learn
+skl2onnx
+supabase
+pandas
+numpy
+python-dotenv
